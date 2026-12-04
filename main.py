@@ -16,5 +16,6 @@ for f in[x for x in os.listdir(I)if x[-3:]=='.in']:
    while k>0 and av[k-1]>b+.3*(pl-b):k-=1
    o=at[k]
    if z==2:
-    ya=M(Y[j:j+3]);o=max(at[k]-14,at[j*cs]-(ya-b)/((en-ya)/(at[-1]-at[j*cs])))
+    ya=M(Y[j:j+3]);o=max(at[k]-14,at[j*cs]-(ya-b)/((en-ya)/(at[-1]-at[j*cs])or 1))
+   if na-k<7:z=0
  J.dump({'label':S[z],'onset_time':o if z else None},open(O+'/'+f[:-3]+'.out','w'))
